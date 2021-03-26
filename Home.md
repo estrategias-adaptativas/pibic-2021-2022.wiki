@@ -1,0 +1,45 @@
+## Informações gerais ##
+
+- [[Modelo de Projeto de pesquisa]]
+- [[Modelo de Plano de trabalho]]
+
+## Lista preliminar de alunos interessados ##
+
+- Bruna Lopes Leite
+
+## Iniciação Científica ##
+
+Limites por orientador:
+
+- 2 bolsistas indicados por edital, total de 3 no conjunto dos editais;
+- 4 voluntários por projeto no Pibic;
+- 2 projetos de pesquisa por edital, total de 3 no conjunto dos dois editais.
+
+### Qualidade construtiva e desempenho higrotérmico (Vanda, parceria FLUG) ###
+
+### Estratégias adaptativas (Pedro) ###
+
+1. Vinculado ao projeto de doutorado da Irina
+2. Vinculado ao projeto de doutorado do Sylvio
+3. Vinculado ao projeto de mestrado da Evillyn
+
+### Clássico Tradicional Eclético (Pedro) ###
+
+1. Vinculado ao projeto de doutorado do Gledson
+2. Vinculado ao projeto de mestrado do Luis Henrique
+
+
+## Iniciação Tecnológica ##
+
+Limites por orientador:
+
+- 2 bolsistas indicados num edital, total de 3 no conjunto dos editais;
+- 1 voluntário por projeto no Pibiti;
+- 2 projetos de pesquisa por edital, total de 3 no conjunto dos dois editais.
+
+### Qualidade construtiva e desempenho higrotérmico (Vanda, parceria FLUG) ###
+
+### Estratégias adaptativas (Pedro, parceria Ábaco) ###
+
+1. [[Duplo digital e dados de manutenção]] — parceria com a Ábaco — representação de dados de manutenção de componentes em modelo BIM e acesso aos dados por meio de QR Code instalado no componente.
+2. [[Representação de reconstituições históricas em BIM]] — demonstrar diferentes graus de certeza em reconstituições, LoD × "Level of Certainty"?
