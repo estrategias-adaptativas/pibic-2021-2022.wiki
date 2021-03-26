@@ -15,7 +15,7 @@ Limites por orientador:
 - 4 voluntários por projeto no Pibic;
 - 2 projetos de pesquisa por edital, total de 3 no conjunto dos dois editais.
 
-### Qualidade construtiva e desempenho higrotérmico (Vanda, parceria FLUG) ###
+### Estado de conservação, qualidade construtiva e desempenho (Vanda, parceria FLUG) ###
 
 ### Estratégias adaptativas (Pedro) ###
 
