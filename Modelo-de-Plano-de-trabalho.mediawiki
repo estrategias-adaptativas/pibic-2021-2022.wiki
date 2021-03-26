@@ -1,5 +1,0 @@
-== Itens e pontuação do plano de trabalho ==
-
-* Adequação ao nível da iniciação científica e ao projeto de pesquisa (10 pontos);
-* Viabilidade de execução quanto a recursos, infraestrutura e metodologia (10 pontos);
-* Cronograma (5 pontos).
