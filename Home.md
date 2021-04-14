@@ -6,6 +6,7 @@
 ## Lista preliminar de alunos interessados ##
 
 - Bruna Lopes Leite
+- Nina d'Orsi Barreto
 
 ## Iniciação Científica ##
 
