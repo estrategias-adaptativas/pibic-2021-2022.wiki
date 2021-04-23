@@ -22,7 +22,7 @@ Limites por orientador:
 
 1. Vinculado ao projeto de doutorado da Irina
 2. Vinculado ao projeto de doutorado do Sylvio
-3. [Vinculado ao projeto de mestrado da Evillyn ](https://github.com/dmcpatrimonio/pibic21-22/wiki/Arquitetura-no-Estado-Novo-(1937-1945):-a-presen%C3%A7a-do-neocolonial-em-edif%C3%ADcios-institucionais-em-Cuiab%C3%A1-MT)
+3. [[Arquitetura no Estado Novo (1937-1945): a presença do neocolonial em edifícios institucionais em Cuiabá-MT]]
 
 ### Clássico Tradicional Eclético (Pedro) ###
 
