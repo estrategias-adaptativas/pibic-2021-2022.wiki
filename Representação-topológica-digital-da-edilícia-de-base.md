@@ -150,4 +150,17 @@ DPI/DPG 02/2020 que podem ser alocados nessa tarefa, caso necessário.
 
 ## Cronograma ##
 
+| Mês | Atividade                                                           |
+|----:|---------------------------------------------------------------------|
+|   1 | Exploração e levantamento dos arquivos e da bibliografia            |
+|   2 | Levantamento e classificação do material de arquivo e bibliográfico |
+|   3 | Levantamento e classificação do material de arquivo e bibliográfico |
+|   4 | Representação geométrica e topológica dos exemplares                |
+|   5 | Representação geométrica e topológica dos exemplares                |
+|   6 | Análises de visibilidade e preenchimento da base de dados           |
+|   7 | Análises de visibilidade e preenchimento da base de dados           |
+|   8 | Análises de visibilidade e preenchimento da base de dados           |
+|   9 | Avaliação visual e classificação dos resultados                     |
+|  10 | Redação do relatório final                                          |
+|  11 | Revisão e formatação do relatório final                             |
 
