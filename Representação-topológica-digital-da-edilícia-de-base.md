@@ -53,6 +53,28 @@ arquitetura doméstica no contexto da consolidação de uma tradição
 arquitetônica luso-brasileira ainda pouco afetada por tecnologias como a
 construção moderna ou a infraestrutura de saneamento.
 
+Os resultados a serem obtidos deste plano de trabalho consistem em modos
+de classificar, agrupar e estabelecer séries genealógicas a partir de
+uma amostra com aproximadamente cem casas urbanas construídas em
+diferentes regiões do Brasil no período 1760--1860. Esses resultados
+darão respaldo à discussão de problemas interpretativos vigentes no
+estudo da arquitetura brasileira do final do Antigo Regime e período
+imperial. Tal respaldo não pretende formular categorias peremptórias nem
+classificações conclusivas, mas demonstrar a viabilidade de se usar
+séries extensas de dados como base para interpretações históricas.
+
+Por sua vez, o conhecimento do processo tipológico da arquitetura
+tradicional brasileira, na sua diversidade regional e transformação
+diacrônica, é um insumo que contribui para a discussão sobre os valores
+culturais do acervo arquitetônico remanescente do século XIX. Esse
+acervo tem sido objeto de estudos de caso arqueológicos e históricos nas
+últimas décadas, mas esse novo conhecimento tem tido pouco rebatimento
+na reflexão sobre a coerência e a valoração de centros históricos desse
+período. A discrepância entre o uso do estilo neoclássico nos principais
+centros urbanos do litoral e a persistência da tradição vernácula dita
+"colonial" no interior do continente oculta semelhanças mais profundas
+na disposição dos ambientes, que esta pesquisa pretende revelar.
+
 O trabalho a ser realizado consiste na coleta de plantas de casas
 publicadas na bibliografia do campo disciplinar ou disponíveis para
 consulta online em arquivos digitalizados, na sua representação gráfica
@@ -66,7 +88,61 @@ Arquitetura e Urbanismo.
 
 ## Viabilidade e metodologia ##
 
-Building Topology Ontology (BOT) e CIDOC
+Este plano de trabalho requer material bibliográfico e de arquivo
+facilmente consultado pela internet, e recursos de conceituação e
+processamento com licenças livres. Esses requisitos permitem a execução
+do plano sob qualquer condição de trabalho presencial ou remoto em vigor
+ao longo do período. O desenvolvimento desta pesquisa é composto por
+quatro etapas, em consonância com os objetivos específicos do plano de
+trabalho:
+
+1. Consultar os acervos digitais da Biblioteca Nacional, Arquivo
+   Nacional, Arquivo Público Mineiro, Arquivo Geral da Cidade do Rio de
+   Janeiro, Biblioteca Pública de Nova York, e outros a serem
+   eventualmente identificados, assim como obras elencadas na
+   bibliografia, de modo a compor um inventário de aproximadamente cem
+   plantas de casas para uso nas etapas subsequentes. Desenhar os
+   perímetros exterior e interiores do pavimento térreo de cada casa no
+   programa de geoprocessamento QGIS.
+
+2. Representar a topologia espacial de cada casa por meio de um grafo
+   justificado, onde cada ambiente é um vértice do grafo e os eixos
+   representam acessos diretos (portas). Descrever os vértices e eixos
+   numa base de dados relacional usando as ontologias do Cidoc-CRM.
+
+3. Processar a representação geométrica das plantas das casas usando o
+   programa de análise espacial depthmapX mediante o plugin "Space
+   Syntax Toolkit" para o QGIS, de modo a obter gráficos de alcance
+   visual. Realizar o mesmo processamento usando o programa
+   Isovists.org. Comparar os resultados de alcance visual do
+   depthmapX com os do Isovists.org, e ambos com os grafos de
+   profundidade espacial, averiguando a correlação entre os resultados.
+
+4. Avaliar visualmente as semelhanças entre os exemplares estudados, por
+   meio dos gráficos de alcance visual e dos grafos de profundidade
+   espacial. Agrupar exemplos semelhantes em "tipos" e mapear a sua
+   distribuição geográfica e ocorrência no tempo.
+
+As tarefas de inclusão e processamento de dados podem ser realizadas num
+computador pessoal simples, com capacidade de processamento condizente
+com o atual estado do trabalho em desenho assistido por computador
+(CAD). Um computador que atenda aos requisitos deste trabalho está à
+disposição da equipe no Laboratório de Estudos da Urbe (LabeUrbe) na
+Faculdade de Arquitetura e Urbanismo da UnB; no entanto, as atividades
+também podem ser desenvolvidas no computador pessoal da aluna e do
+orientador enquanto persistir o regime de trabalho remoto. Todos os
+programas necessários têm licença livre e gratuita e podem ser
+instalados sem restrições; os arquivos podem ser compartilhados pela
+plataforma Sharepoint ou ainda no GitHub.
+
+O universo previsto, compreendendo cerca de uma centena de plantas de
+casas urbanas, pode ser processado dentro do cronograma previsto sem
+grandes dificuldades, uma vez que os desenhos a serem realizados têm
+natureza esquemática. Embora o tempo de processamento das análises seja
+alto dependendo dos recursos computacionais empenhados, esse
+processamento pode ser executado de modo não assistido, e eventualmente
+ser realizado num servidor virtual; há recursos remanescentes do edital
+DPI/DPG 02/2020 que podem ser alocados nessa tarefa, caso necessário.
 
 ## Bibliografia ##
 
