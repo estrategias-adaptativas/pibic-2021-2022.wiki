@@ -22,7 +22,7 @@ Limites por orientador:
 
 1. Vinculado ao projeto de doutorado da Irina
 2. Vinculado ao projeto de doutorado do Sylvio
-3. [[Arquitetura no Estado Novo (1937-1945): a presença do neocolonial em edifícios institucionais em Cuiabá-MT]] (indicação para bolsa)
+3. [[Arquitetura no Estado Novo (1937-1945): a presença do neocolonial em edifícios institucionais em Cuiabá-MT]]
 4. [[Representação topológica digital da edilícia de base]]
 
 ### Clássico Tradicional Eclético (Pedro) ###
