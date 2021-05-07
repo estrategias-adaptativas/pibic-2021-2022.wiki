@@ -6,7 +6,7 @@
 ## Lista preliminar de alunos interessados ##
 
 - Bruna Lopes Leite
-- Nina d'Orsi Barreto
+- ~~Nina d'Orsi Barreto~~
 
 ## Iniciação Científica ##
 
@@ -27,7 +27,7 @@ Limites por orientador:
 
 ### Clássico Tradicional Eclético (Pedro) ###
 
-1. Vinculado ao projeto de doutorado do Gledson
+1. [[Edilícia de base eclética em Goiás]]
 2. Vinculado ao projeto de mestrado do Luis Henrique
 
 ## Iniciação Tecnológica ##
