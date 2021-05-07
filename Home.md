@@ -7,6 +7,13 @@
 
 - Bruna Lopes Leite
 - ~~Nina d'Orsi Barreto~~
+- Carolina Tavares
+- Clara Ismênia Lima
+- Eduarda Toscano
+- Gabrielle Seabra Toledo
+- Igor Oliveira
+- Júlia Lima
+- Letícia Riccardi
 
 ## Iniciação Científica ##
 
@@ -22,7 +29,7 @@ Limites por orientador:
 
 1. Vinculado ao projeto de doutorado da Irina
 2. Vinculado ao projeto de doutorado do Sylvio
-3. [[Arquitetura no Estado Novo (1937-1945): a presença do neocolonial em edifícios institucionais em Cuiabá-MT]]
+3. [[Arquitetura no Estado Novo (1937-1945): a presença do neocolonial em edifícios institucionais em Cuiabá-MT]] **Bruna Lopes Leite**
 4. [[Representação topológica digital da edilícia de base]]
 
 ### Clássico Tradicional Eclético (Pedro) ###
