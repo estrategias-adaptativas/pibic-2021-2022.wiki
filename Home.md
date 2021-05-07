@@ -5,7 +5,7 @@
 
 ## Lista preliminar de alunos interessados ##
 
-- Bruna Lopes Leite
+- ~~Bruna Lopes Leite~~
 - ~~Nina d'Orsi Barreto~~
 - Carolina Tavares
 - Clara Ismênia Lima
@@ -14,6 +14,7 @@
 - Igor Oliveira
 - Júlia Lima
 - Letícia Riccardi
+- Teresa Ferreira
 
 ## Iniciação Científica ##
 
