@@ -9,7 +9,7 @@
 - ~~Nina d'Orsi Barreto~~
 - Carolina Tavares
 - Clara Ismênia Lima
-- Eduarda Toscano
+- ~~Eduarda Toscano~~
 - Gabrielle Seabra Toledo
 - Igor Oliveira
 - Júlia Lima
