@@ -28,7 +28,7 @@ Limites por orientador:
 
 ### Estratégias adaptativas (Pedro) ###
 
-1. Vinculado ao projeto de doutorado da Irina
+1. [[Inventário de registros sobre a apropriação do patrimônio da cidade de Goiás]]
 2. Vinculado ao projeto de doutorado do Sylvio
 3. [[Arquitetura no Estado Novo (1937-1945): a presença do neocolonial em edifícios institucionais em Cuiabá-MT]] **Bruna Lopes Leite**
 4. [[Representação topológica digital da edilícia de base]]
