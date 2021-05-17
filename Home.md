@@ -36,7 +36,7 @@ Limites por orientador:
 ### Clássico Tradicional Eclético (Pedro) ###
 
 1. [[Edilícia de base eclética em Goiás]]
-2. Vinculado ao projeto de mestrado do Luis Henrique
+2. [[Espacialização da arquitetura eclética no oeste mineiro]]
 
 ## Iniciação Tecnológica ##
 
