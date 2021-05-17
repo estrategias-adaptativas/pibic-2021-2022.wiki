@@ -11,10 +11,10 @@
 - Clara Ismênia Lima
 - ~~Eduarda Toscano~~
 - ~~Gabrielle Seabra Toledo~~
-- Igor Oliveira
+- ~~Igor Oliveira~~
 - Júlia Lima
 - Letícia Riccardi
-- Teresa Ferreira
+- ~~Teresa Ferreira~~
 
 ## Iniciação Científica ##
 
@@ -47,6 +47,8 @@ Limites por orientador:
 - 2 projetos de pesquisa por edital, total de 3 no conjunto dos dois editais.
 
 ### Qualidade construtiva e desempenho higrotérmico (Vanda, parceria FLUG) ###
+
+- Teresa Ferreira
 
 ### Estratégias adaptativas (Pedro, parceria Ábaco) ###
 
