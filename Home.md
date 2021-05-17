@@ -10,7 +10,7 @@
 - Carolina Tavares
 - Clara Ismênia Lima
 - ~~Eduarda Toscano~~
-- Gabrielle Seabra Toledo
+- ~~Gabrielle Seabra Toledo~~
 - Igor Oliveira
 - Júlia Lima
 - Letícia Riccardi
@@ -28,14 +28,14 @@ Limites por orientador:
 
 ### Estratégias adaptativas (Pedro) ###
 
-1. [[Inventário de registros sobre a apropriação do patrimônio da cidade de Goiás]]
+1. [[Inventário de registros sobre a apropriação do patrimônio da cidade de Goiás]] **Igor Oliveira**
 2. Vinculado ao projeto de doutorado do Sylvio
 3. [[Arquitetura no Estado Novo (1937-1945): a presença do neocolonial em edifícios institucionais em Cuiabá-MT]] **Bruna Lopes Leite**
 4. [[Representação topológica digital da edilícia de base]] **Eduarda Toscano**
 
 ### Clássico Tradicional Eclético (Pedro) ###
 
-1. [[Edilícia de base eclética em Goiás]]
+1. [[Edilícia de base eclética em Goiás]] **Gabrielle Toledo**
 2. [[Espacialização da arquitetura eclética no oeste mineiro]]
 
 ## Iniciação Tecnológica ##
