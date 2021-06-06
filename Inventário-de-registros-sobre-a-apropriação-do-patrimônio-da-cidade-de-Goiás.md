@@ -1,3 +1,5 @@
+# Objetivos #
+
 Como objetivo geral propõe-se compreender a integração da participação comunitária com as apropriações coletivas historicamente verificadas na cidade de Goiás de maneira mais aprofundada, buscando elementos que possam elucidar as formas como os indivíduos apreendem e criam vínculos com seus espaços constituídos como patrimônio cultural.
 
 Assim, busca-se lançar olhares alternativos sobre a preservação patrimonial por vias comunitárias e não apenas institucionais, considerando-se que essa cidade apresenta diversos exemplos de iniciativas com esse enfoque. Tais resultados podem contribuir para potencializar as ações governamentais convencionalmente aplicadas durante décadas, a exemplo das fragilizadas atividades de educação patrimonial adotadas pelo IPHAN - Instituto do Patrimônio Histórico e Artístico Nacional, podendo inclusive torna-se exemplo de boas práticas para outros locais.
@@ -8,3 +10,8 @@ Em apoio a esse objetivo principal, seguem os objetivos específicos da pesquisa
 * Compreender e mapear física e temporalmente, a partir da documentação descrita acima, lugares de memória, permanências e esquecimentos no âmbito arquitetônico e urbanístico mais representativos na cidade de Goiás, observando as relações estabelecidas entre estes e os diferentes processos de apropriação coletiva verificados no recorte espacial selecionado. 
 * Identificar e analisar os diferentes processos de apropriações comunitárias observadas nos recortes espaciais escolhidos (em especial naqueles de convivência, como as praças) ao longo do tempo, buscando compreender o que as originaram e estimularam, através da investigação do imaginário urbano e da memória coletiva locais, a ser realizada a partir de relatos e representações levantados nas fontes obtidas e descritas acima.
 
+# Metodologia e viabilidade #
+
+# Competências do aluno #
+
+Eu me interesso por todos os planos de trabalho, em especial "Inventário de registros sobre a apropriação do patrimônio da cidade de Goiás", principalmente porque eu sinto que de todas as cadeiras de história, Brasil Colônia teve ensino um pouco prejudicado, pois o professor Reinaldo teve problemas de saúde e por parte do semestre não tínhamos professor. Então eu estou tomando este PIBIC como uma maneira de me aprofundar no assunto e compensar essa deficiência. Tirando isso acredito Arquitetura do Brasil Moderno tenha sido proveitosa e que tenho os conhecimentos necessários sobre Patrimônio Histórico e sobre o IPHAN, e é um assunto que também muito me interessa. Também realizei PIBIC como bolsista no edital de 2019/2020 onde produzi um artigo com título "Qualidade da iluminação e Eficiência energética: soluções integradas para edificações não residenciais", e tenho experiência com pesquisa científica e produção de artigo segundo as normas da ABNT.
