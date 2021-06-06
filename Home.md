@@ -2,7 +2,6 @@
 
 - [[Modelo de Projeto de pesquisa]]
 - [[Modelo de Plano de trabalho]]
-- [[Plano de Trabalho Ecletismo em Território Goiano]]
 
 ## Lista preliminar de alunos interessados ##
 
