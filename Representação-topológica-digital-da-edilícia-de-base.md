@@ -148,6 +148,15 @@ DPI/DPG 02/2020 que podem ser alocados nessa tarefa, caso necessário.
 
 ## Competências e habilidades ##
 
+Tendo como base o plano de trabalho de Representação topológica digital da edilícia de base, penso que conseguiria atingir os objetivos apresentados por meio da metodologia escolhida.
+
+Me considero uma pessoa prática, objetiva e organizada, lidando bem com prazos. Já trabalhei com o programa QGIS na matéria de PU1 com as professoras Vânia e Liza, que deram uma aula explicativa de como utilizar a ferramenta. Já fui introduzida ao programa DepthMapx, mas nunca produzi nenhum tipo de trabalho com ele. Não sei utilizar os programas por completo, mas sou uma pessoa que aprende rápido os comandos. 
+Além de possuir domínio básico na ferramenta CAD, penso que adquiri certa habilidade de análise interpretativa da arquitetura durante o curso, já tendo cursado as matérias de História da Arquitetura e da Arte 1 e 2 e Arquitetura e Urbanismo no Brasil Colônia e Império, que julgo como importantes para a pesquisa.
+
+Possuo computador pessoal com a capacidade de processamento necessária para a produção do trabalho.
+Me interesso pelo tema do projeto de pesquisa e estou disposta a aprender.
+
+
 ## Cronograma ##
 
 | Mês | Atividade                                                           |
