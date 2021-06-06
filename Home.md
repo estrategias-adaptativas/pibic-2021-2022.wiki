@@ -7,7 +7,7 @@
 
 - ~~Bruna Lopes Leite~~
 - ~~Nina d'Orsi Barreto~~
-- Carolina Tavares
+- ~~Carolina Tavares~~
 - Clara Ismênia Lima
 - ~~Eduarda Toscano~~
 - ~~Gabrielle Seabra Toledo~~
@@ -36,7 +36,7 @@ Limites por orientador:
 ### Clássico Tradicional Eclético (Pedro) ###
 
 1. [[Edilícia de base eclética em Goiás]] **Gabrielle Toledo**
-2. [[Espacialização da arquitetura eclética no oeste mineiro]]
+2. [[Espacialização da arquitetura eclética no oeste mineiro]] **Carolina Tavares**
 
 ## Iniciação Tecnológica ##
 
