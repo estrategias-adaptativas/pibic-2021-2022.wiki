@@ -85,3 +85,8 @@ Mês   |	Etapa
 11º   |	Desenvolvimento textual: revisão e correções.
 12º   |	Desenvolvimento textual: revisão e formatação final.
 
+# Competências da aluna #
+
+Visa seguir carreira acadêmica na área de Teoria e História. Neste sentido, tem buscado melhorar e aprofundar seus conhecimentos nesta área sendo monitora de História da arquitetura e da arte 2 e tendo participado de eventos acadêmicos, dentre os quais se destaca o VI ENANPARQ. Outra habilidade relevante é a sua experiência no trabalho com os softwares de arquitetura e projeto, editores de texto e imagem que serão necessários para a execução deste projeto de pesquisa.
+
+Atualmente, desenvolve o projeto "A influência da morfologia urbana na criação de diferentes microclimas em Brasília" com bolsa de iniciação científica do CNPq sob a orientação da professora doutora Marta Romero.  Participa da coordenação de roteiro do projeto de extensão Pé na Estrada que visa o estudo do patrimônio histórico brasileiro através da experiência prática em viagens. Participou ainda como monitora de Projeto arquitetônico 1 e Bioclimatismo em 2019.
