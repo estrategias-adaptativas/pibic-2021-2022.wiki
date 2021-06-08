@@ -23,6 +23,8 @@ CZAJKOWSKI, Jorge. Guia da Arquitetura Eclética no Rio de Janeiro. Ed. Centro d
 
 DEMPSEY, Amy. Estilos, Escolas e Movimentos. Tradução de Carlos Eugênio Marcondes de Moura. São Paulo: editora Cosac Naify, 2003.
 
+FABRIS, A. Ecletismo na Arquitetura Brasileira. São Paulo: Nobel; Editora da Universidade de São Paulo, 1987.
+
 HEYL, Anke von. A Arte Nova. Coleção Art Pocket. Colônia: editora H. F. Ullmann, 2009.
 
 KÜHL, B. A estação da Luz, in: revista eletrônica: Disponível em https://www.aecweb.com.br/cont/a/a-arquitetura-da-estacao-da-luz_12819 acessado em 10/09/2019.
@@ -35,7 +37,7 @@ OLIVEIRA, A. M. V. Fazendas Goianas: a casa como universo de fronteira. Goiânia
 
 PALAZZO, P. P. LEMOS, R. C. C. Habitação urbana no interior do Brasil entre tradição e modernidade - Quatro estudos de caso no Estado de Goiás. 2º Congresso Internacional de História da Construção Luso-Brasileira Porto, Dezembro de 2016. 
 
-FABRIS, A. Ecletismo na Arquitetura Brasileira. São Paulo: Nobel; Editora da Universidade de São Paulo, 1987.
+
 
 # Competências da aluna #
 
